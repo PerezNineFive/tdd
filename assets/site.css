@@ -655,19 +655,19 @@ footer ul a:hover{color:var(--gold)}
 .press-list svg{position:absolute;right:20px;top:50%;width:18px;height:18px;transform:translateY(-50%)}
 
 /* ---------- hero: painted scene (night Philadelphia) ---------- */
-.hero.scene{--sky:#0D2548;background:var(--sky);color:var(--cream);overflow:hidden;isolation:isolate}
+.hero.scene{background:var(--space);color:var(--cream);overflow:hidden;isolation:isolate}
 .hero.scene .meta,.hero.scene .globe{color:var(--cream)}
 .hero.scene .meta .r{border-color:var(--cream)}
-.hero.scene .hero-sub{color:#C9D2E3}
+.hero.scene .hero-sub{color:var(--ti)}
 .hero.scene .hero-sub strong{color:var(--cream)}
-.hero.scene .hero-h em{color:#F0644C}
+.hero.scene .hero-h em{color:var(--red)}
 .hero.scene .lnk{color:var(--cream)}
 .hero.scene .lnk:hover{color:var(--gold)}
 .hero.scene .btn:hover{background:var(--cream);color:var(--space)}
 .hero.scene .stats{border-color:var(--cream)}
 .hero.scene .stat{border-color:rgba(241,229,204,.25)}
-.hero.scene .stat b span{color:#F0644C}
-.hero.scene .stat small{color:#C9D2E3}
+.hero.scene .stat b span{color:var(--red)}
+.hero.scene .stat small{color:var(--ti)}
 .hero.scene .hero-copy{position:relative;z-index:2}
 .scene-art{margin:0;position:relative}
 .scene-art svg{display:block;width:100%;height:100%}
@@ -690,8 +690,8 @@ footer ul a:hover{color:var(--gold)}
   /* painting keeps its own proportions, pinned bottom-right; any extra height above it is the same navy as its sky */
   .scene-art{position:absolute;right:0;bottom:0;width:100%;aspect-ratio:1670/942;z-index:0}
   .scene-art::after{content:"";position:absolute;inset:0;pointer-events:none;
-    background:linear-gradient(90deg,var(--sky) 0,rgba(13,37,72,.94) 30%,rgba(13,37,72,.7) 38%,rgba(13,37,72,0) 49%)}
-  .scene-art::before{content:"";position:absolute;left:0;right:0;top:-1px;height:14%;z-index:1;pointer-events:none;background:linear-gradient(var(--sky),rgba(13,37,72,0))}
+    background:linear-gradient(90deg,var(--space) 0,rgba(23,24,22,.93) 30%,rgba(23,24,22,.66) 38%,rgba(23,24,22,0) 49%)}
+  .scene-art::before{content:"";position:absolute;left:0;right:0;top:-1px;height:34%;z-index:1;pointer-events:none;background:linear-gradient(var(--space),rgba(23,24,22,0))}
   .hero.scene .hero-copy{width:min(520px,36vw)}
 }
 @media (max-width:1000px){
@@ -699,8 +699,19 @@ footer ul a:hover{color:var(--gold)}
   .scene-art{margin:40px 0 0}
   /* phones: a 6:5 crop anchored right keeps City Hall and Tony in frame */
   .scene-art svg{aspect-ratio:6/5;height:auto}
-  .scene-art::before{content:"";position:absolute;left:0;right:0;top:-1px;height:20%;background:linear-gradient(var(--sky),rgba(13,37,72,0));pointer-events:none}
+  .scene-art::before{content:"";position:absolute;left:0;right:0;top:-1px;height:34%;background:linear-gradient(var(--space),rgba(23,24,22,0));pointer-events:none}
 }
+/* flying cars (scene units = painting pixels). Slow, few, and only in the open sky; off for reduced motion */
+.car{will-change:transform}
+.car-a{transform:translate(-260px,214px)}
+.car-b{transform:translate(1120px,64px)}
+@media (prefers-reduced-motion:no-preference){
+  .car-a{animation:carA 19s 1.5s cubic-bezier(.45,.05,.55,.95) infinite}
+  .car-b{animation:carB 27s 7s linear infinite}
+  @keyframes carA{0%{transform:translate(-260px,214px)}62%{transform:translate(1010px,158px)}100%{transform:translate(1010px,158px)}}
+  @keyframes carB{0%{transform:translate(1120px,64px)}55%{transform:translate(-120px,88px)}100%{transform:translate(-120px,88px)}}
+}
+@media (prefers-reduced-motion:reduce){.car-b{display:none}.car-a{transform:translate(560px,120px)}}
 /* nav reads on the dark sky until it picks up its cream scrolled background */
 body:has(.hero.scene) .nav:not(.sc) ul a{color:var(--cream)}
 body:has(.hero.scene) .nav:not(.sc) ul a:hover{color:var(--gold)}
