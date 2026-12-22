@@ -657,7 +657,7 @@ footer ul a:hover{color:var(--gold)}
 .press-list svg{position:absolute;right:20px;top:50%;width:18px;height:18px;transform:translateY(-50%)}
 
 /* ---------- hero: painted scene (studio window over tomorrow's Philadelphia) ---------- */
-.hero.scene{background:var(--deep);color:var(--cream);overflow:hidden;isolation:isolate;padding-bottom:0}
+.hero.scene{--night:#01243A;background:var(--night);color:var(--cream);overflow:hidden;isolation:isolate;padding-bottom:0}
 .hero.scene .hero-copy{position:relative;z-index:2}
 .hero.scene .kicker{color:#F4C06A;margin:0 0 16px}
 .hero.scene .hero-h em{color:#FFB591}
@@ -669,15 +669,30 @@ footer ul a:hover{color:var(--gold)}
 .scene-art{margin:0;position:relative}
 .scene-art svg{display:block;width:100%;height:100%}
 .bp-mark{opacity:.92}
+/* launch bay: the rocket waits, vents when the call button is hovered, and leaves when it is pressed */
+.bay-flame,.bay-smoke{opacity:0}
+.bay-smoke circle{transform-box:fill-box;transform-origin:50% 100%;transform:scale(.2);transition:transform .5s var(--ease)}
+.bay-smoke{transition:opacity .3s}
+@media (prefers-reduced-motion:no-preference){
+  .tw{animation:tw 7s var(--d,0s) ease-in-out infinite}
+  @keyframes tw{0%,70%,100%{opacity:1}85%{opacity:.25}}
+  .hero.scene:has([data-launch]:hover) .bay-smoke,.hero.scene:has([data-launch]:focus-visible) .bay-smoke{opacity:1}
+  .hero.scene:has([data-launch]:hover) .bay-smoke circle,.hero.scene:has([data-launch]:focus-visible) .bay-smoke circle{transform:scale(.62)}
+  .hero.scene.launch .bay-smoke{opacity:1}
+  .hero.scene.launch .bay-smoke circle{transform:scale(1.7);transition-duration:1.2s}
+  .hero.scene.launch .bay-flame{opacity:1}
+  .hero.scene.launch .bay-rocket{animation:launch 1.5s cubic-bezier(.6,0,.9,.55) forwards}
+  @keyframes launch{0%{transform:none}5%{transform:translateX(-1.5px)}10%{transform:translateX(1.5px)}15%{transform:translateX(-1px)}20%{transform:none}100%{transform:translateY(-820px)}}
+}
 /* flying cars (scene units = painting pixels): slow, few, still for reduced motion */
-.car-a{transform:translate(890px,300px)}
+.car-a{transform:translate(1130px,60px)}
 .car-b{transform:translate(1720px,30px)}
 @media (prefers-reduced-motion:no-preference){
   .bp-mark{opacity:0;animation:inkIn 1.4s 1s var(--ease) forwards}
   @keyframes inkIn{to{opacity:.92}}
   .car-a{animation:carA 26s 1s linear infinite backwards}
   .car-b{animation:carB 38s 9s linear infinite}
-  @keyframes carA{0%{transform:translate(600px,372px);opacity:0}6%{opacity:1}70%,100%{transform:translate(1700px,190px);opacity:1}}
+  @keyframes carA{0%{transform:translate(650px,292px)}70%,100%{transform:translate(1700px,36px)}}
   @keyframes carB{0%{transform:translate(1790px,20px);opacity:1}38%{opacity:1}50%,100%{transform:translate(760px,64px);opacity:0}}
 }
 @media (min-width:1001px){
@@ -685,15 +700,16 @@ footer ul a:hover{color:var(--gold)}
   .hero.scene .wrap{padding-left:8vw}
   .hero.scene .hero-copy{width:min(600px,42vw)}
   .hero.scene .hero-h{font-size:clamp(50px,5.6vw,96px);max-width:none}
-  .hero.scene .hero-sub{max-width:31vw;margin:clamp(14px,1.5vw,24px) 0 clamp(20px,2vw,32px);font-size:clamp(15px,1.2vw,19px);line-height:1.55}
-  /* over the sunset the link needs its own ground */
-  .hero.scene .lnk{background:var(--deep);border:0;padding:19px 22px}
+  .hero.scene .hero-sub{max-width:29.5vw;margin:clamp(14px,1.5vw,24px) 0 clamp(20px,2vw,32px);font-size:clamp(15px,1.2vw,19px);line-height:1.55}
+  /* over the city the link needs its own ground */
+  .hero.scene .lnk{background:var(--deep);border:0;padding:19px 18px}
+  .hero.scene .acts{gap:14px}
   .scene-art{position:absolute;inset:0;z-index:0}
   /* a dusk wash behind the copy that clears before the sunset, and ceiling shade behind the menu */
   .scene-art::after{content:"";position:absolute;inset:0;pointer-events:none;
-    background:linear-gradient(90deg,rgba(7,60,83,.86) 0,rgba(7,60,83,.78) 36%,rgba(7,60,83,0) 58%);
+    background:linear-gradient(90deg,rgba(1,40,62,.7) 0,rgba(1,40,62,.55) 34%,rgba(1,40,62,0) 50%);
     -webkit-mask-image:linear-gradient(#000 48%,transparent 62%);mask-image:linear-gradient(#000 48%,transparent 62%)}
-  .scene-art::before{content:"";position:absolute;inset:0 0 auto;height:150px;z-index:1;pointer-events:none;background:linear-gradient(rgba(7,50,68,.96) 35%,rgba(7,50,68,0))}
+  .scene-art::before{content:"";position:absolute;inset:0 0 auto;height:150px;z-index:1;pointer-events:none;background:linear-gradient(rgba(1,30,48,.92) 35%,rgba(1,30,48,0))}
   body:has(.hero.scene) .nav{padding-inline:8vw var(--gut)}
   body:has(.hero.scene) .nav .logo{transition:width .35s var(--ease)}
   body:has(.hero.scene) .nav:not(.sc) .logo{width:168px}
@@ -702,7 +718,7 @@ footer ul a:hover{color:var(--gold)}
   .hero.scene .hero-h{font-size:clamp(46px,13vw,84px)}
   .scene-art{margin-top:32px}
   .scene-art svg{aspect-ratio:5/6;height:auto}
-  .scene-art::before{content:"";position:absolute;left:0;right:0;top:-1px;height:26%;background:linear-gradient(var(--deep),rgba(13,58,72,0));pointer-events:none}
+  .scene-art::before{content:"";position:absolute;left:0;right:0;top:-1px;height:26%;background:linear-gradient(var(--night),rgba(1,36,58,0));pointer-events:none}
 }
 @media (min-width:640px) and (max-width:1000px){.scene-art svg{aspect-ratio:5/4}}
 /* stats strip under the scene */

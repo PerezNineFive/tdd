@@ -69,3 +69,22 @@
     fromHash(); addEventListener('hashchange', fromHash);
   }
 })();
+
+/* Hero: pressing "Book a discovery call" launches the rocket, then opens the booking page. */
+(() => {
+  const btn = document.querySelector('[data-launch]');
+  const hero = btn && btn.closest('.hero');
+  const rocket = hero && hero.querySelector('.bay-rocket');
+  if (!rocket) return;
+  btn.addEventListener('click', e => {
+    if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const b = rocket.getBoundingClientRect();
+    if (b.top > innerHeight * .8 || b.bottom < 0) return; // rocket is off screen: just go
+    e.preventDefault();
+    if (hero.classList.contains('launch')) return;
+    hero.classList.add('launch');
+    setTimeout(() => { location.href = btn.href; }, 1400);
+  });
+  addEventListener('pageshow', () => hero.classList.remove('launch'));
+})();
