@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..900,0..100,0..1;1,9..144,400..900,0..100,0..1&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=c1d06041">
+<link rel="stylesheet" href="assets/site.css?v=c126b885">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -159,15 +159,6 @@
 <header class="hero scene">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <div class="meta">
-        <div class="label">Brand<br>Design<br>Websites<br>Content<br>Systems</div>
-        <div class="label r">Est. MMXX<br>PHL</div>
-      </div>
-      <div class="logo on-dark" role="img" aria-label="Tony Does Design"><i></i><i class="r"></i><span class="glint"></span></div>
-      <div class="tagrow">
-        <span class="label">Ideas for a brighter tomorrow.</span>
-        <svg class="globe" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="24" cy="24" r="20"/><path d="M4 24h40M7.5 13h33M7.5 35h33"/><g class="spin"><ellipse cx="24" cy="24" rx="9" ry="20"/></g></g></svg>
-      </div>
       <h1 class="label kicker">Philadelphia brand identity designer</h1>
       <p class="h hero-h">The future, <em>by design.</em></p>
       <p class="hero-sub">I build brand identities for scaling businesses that have outgrown their first logo, their first tagline and their first impression. <strong>Twelve years of institutional design rigor</strong>, pointed at brands that want to mean something.</p>
@@ -175,36 +166,41 @@
         <a class="btn" href="/book/">Book a discovery call <svg><use href="#star4"/></svg></a>
         <a class="lnk" href="#services">See services</a>
       </div>
-      <div class="stats">
-        <div class="stat"><b>12<span>+</span></b><small>Years of craft</small></div>
-        <div class="stat"><b>50<span>+</span></b><small>Brands built</small></div>
-        <div class="stat"><b>500K</b><small>Customers reached</small></div>
-      </div>
     </div>
-
   </div>
-  <!-- Scene: retro-futurist Philadelphia at night. The blueprint mark is drawn in code over the painting's blank sheet,
-       mapped onto the drafting table with an affine matrix (unit square -> sheet corners in image pixels). -->
+  <!-- Scene units are the painting's own pixels; the sky is extended 144px above the original. -->
   <figure class="scene-art">
-    <svg viewBox="0 0 1670 942" preserveAspectRatio="xMaxYMax slice" role="img" aria-labelledby="scene-t">
-      <title id="scene-t">Illustration in a 1950s retro-futurist style: Tony on a night terrace looking out over a Philadelphia of tomorrow, City Hall's clock tower lit among sweeping mid-century pavilions, with the Tony Does Design mark drafted on a blueprint at his table.</title>
-      <image href="assets/img/hero-philly-tomorrow.webp" width="1670" height="942"/>
-      <!-- flying cars: they fly in the open sky only, slipping behind the pavilion canopy on the right -->
-      <defs><clipPath id="sky-clip"><path d="M0 0H1190L1050 90 962 180 950 262H0Z"/></clipPath></defs>
+    <svg viewBox="0 -144 1672 1085" preserveAspectRatio="xMaxYMax slice" role="img" aria-labelledby="scene-t">
+      <title id="scene-t">Mid-century illustration: Tony, seen from behind in a rust-red knit shirt, looks out of a high-rise studio window at a futuristic Philadelphia at dusk, with City Hall's clock tower to his right and the Tony Does Design logo on a blueprint across his desk.</title>
+      <defs><clipPath id="sky-clip">
+        <path clip-rule="evenodd" d="M95-144H835V490H95ZM681 352L670 490H693ZM725 302L711 490H740ZM762 428L755 490H770Z"/>
+        <path d="M875-144H1273V320L1215 272L1209 200L1190 158L1150 148L1115 165L1103 220L1105 262L1075 295L1020 325L1002 370L996 402H875Z"/>
+        <path clip-rule="evenodd" d="M1312-144H1607V336H1312ZM1466 83L1456 90V126L1447 135L1432 208L1420 215L1423 336H1514L1517 215L1504 208L1486 135L1477 126V90Z"/>
+        <path d="M1648-144H1672V300H1648Z"/>
+      </clipPath></defs>
+      <image href="assets/img/hero-studio-window.webp" y="-144" width="1672" height="1085"/>
+      <!-- cars pass behind the window frames, spires, Tony and City Hall -->
       <g clip-path="url(#sky-clip)" aria-hidden="true">
-        <g class="car car-a"><image href="assets/img/flying-car.webp" width="210" height="57"/></g>
-        <g class="car car-b"><image href="assets/img/flying-car.webp" width="100" height="27" transform="scale(-1 1)" x="-100"/></g>
+        <g class="car car-a"><image href="assets/img/flying-car.webp" width="176" height="48"/></g>
+        <g class="car car-b"><image href="assets/img/flying-car.webp" width="92" height="25" transform="scale(-1 1)" x="-92"/></g>
       </g>
-      <g class="bp" transform="matrix(280 -28 140 110 145 825)">
-        <g class="bp-lines" fill="none" stroke="#EAF1FF" stroke-width="1" vector-effect="non-scaling-stroke">
-          <path pathLength="1" d="M.06 .5H.94M.5 .08V.92" stroke-dasharray=".02 .015" opacity=".45"/>
-          <path pathLength="1" d="M.19 .17H.81M.19 .12V.22M.81 .12V.22" opacity=".7"/>
-        </g>
-        <image class="bp-mark" href="assets/img/logo-blueprint.png" x=".19" y=".27" width=".62" height=".46" preserveAspectRatio="none"/>
+      <!-- the real logo, laid flat on the blueprint (unit square mapped to the sheet) -->
+      <g class="bp" transform="matrix(463 -19 100 80 835.5 821.5)">
+        <image class="bp-mark" href="assets/img/logo-blueprint.png" x=".21" y=".14" width=".58" height=".72" preserveAspectRatio="none"/>
       </g>
     </svg>
   </figure>
 </header>
+<div class="dark ledger">
+  <div class="wrap">
+    <p class="ledger-line label"><svg class="globe" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="24" cy="24" r="20"/><path d="M4 24h40M7.5 13h33M7.5 35h33"/><g class="spin"><ellipse cx="24" cy="24" rx="9" ry="20"/></g></g></svg>Ideas for a brighter tomorrow.</p>
+    <div class="stats">
+      <div class="stat"><b>12<span>+</span></b><small>Years of craft</small></div>
+      <div class="stat"><b>50<span>+</span></b><small>Brands built</small></div>
+      <div class="stat"><b>500K</b><small>Customers reached</small></div>
+    </div>
+  </div>
+</div>
 
 <!-- CAPABILITIES -->
 <div class="dark caps" aria-label="What I do">
