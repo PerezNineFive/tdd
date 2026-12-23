@@ -78,6 +78,7 @@ h3{font:400 clamp(1.4rem,2.2vw,2.2rem)/1.05 var(--wide);letter-spacing:-.025em}
 
 /* 1. hero */
 .hero{position:relative;isolation:isolate;display:flex;flex-direction:column;height:100vh;height:100svh;min-height:36rem;max-height:70vw;padding-top:var(--bar)}
+.hero picture{display:contents}
 .hero .art{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover;object-position:100% 0}
 .title{margin:clamp(.25rem,1.6vh,1.5rem) 0 0 var(--pad);font:400 min(5.7vw,9.6vh)/.92 var(--wide);letter-spacing:-.035em}
 .copy{padding:clamp(1rem,2.6vh,2rem) var(--pad) 0}
@@ -189,7 +190,7 @@ button:hover>.dial{transform:rotate(35deg)}button[data-step="-1"]:hover>.dial{tr
 /* 4. services: three towers, taller as the work gets bigger */
 .services{background:var(--red);color:var(--ink);padding:var(--gap) 0 0;overflow:hidden}
 .services .head{padding:0 var(--pad)}
-.services .head p{font-weight:600}
+.services .head p{font-weight:600;color:#000}
 .towers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:clamp(1.75rem,3.4vw,3.75rem);padding:clamp(4rem,8vw,8rem) var(--pad) 0}
 .tower{position:relative;display:flex;flex-direction:column}
 .cap{width:100%;fill:var(--ink);margin-bottom:-2px}
