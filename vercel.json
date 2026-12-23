@@ -4,12 +4,12 @@
   "redirects": [
     {
       "source": "/coffee",
-      "destination": "/",
+      "destination": "/book/",
       "permanent": true
     },
     {
       "source": "/coffee/",
-      "destination": "/",
+      "destination": "/book/",
       "permanent": true
     }
   ],
