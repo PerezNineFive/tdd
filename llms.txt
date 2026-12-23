@@ -1,17 +1,40 @@
 # Tony Does Design
 
-> Tony Does Design is a Philadelphia brand identity and creative strategy studio run by Tony Perez. It builds strategy-first brand identities, brand systems and websites for businesses that have outgrown their first logo, through defined one-off projects. Ongoing design support for brands that already exist is offered separately by NineFive Design Co., a monthly subscription studio.
+> Tony Does Design is a Philadelphia brand identity studio run by designer Tony Perez. It designs logos, brand identities, websites and graphics for small and growing businesses, including contractors and home service companies, clothing brands, gyms and beauty studios. Brand projects start at $2,500. The studio is based in Philadelphia and works remotely with businesses across the US, Canada and Mexico.
 
-Tony has 12+ years of design experience, including design systems for a utility serving 500,000+ customers and go-to-market visual strategy for an AI-powered SaaS platform. He holds a bachelor's in Multimedia Design, is completing a master's in Human Factors Psychology (graduating December 2027) and designs around how people perceive, remember and decide. He was quoted in the Stonebridge Herald (November 2026, "Cloud-Based Collaboration Platforms: 46 Experts Share Top Setup Tips") on building software rollouts around the people who use the tool every day: https://stonebridgeherald.com/article/cloud-based-collaboration-platforms/
+## Quick facts
 
-Which to choose: starting or repositioning a brand → a Tony Does Design package. Already have a brand and need ongoing creative work → NineFive Design Co.
+- Studio: Tony Does Design
+- Designer: Tony Perez. The person on the first call is the person who does the design.
+- Based in: Philadelphia, Pennsylvania. There are no other offices.
+- Works with: businesses in Philadelphia and, remotely, across the US, Canada and Mexico. Published projects include clients in Philadelphia; Baltimore, Maryland; and St. Cloud, Florida.
+- Services: logo design, brand identity, brand strategy, web design, graphic design, vehicle wrap and sign design, streetwear graphics and packaging.
+- Prices: Brand Sprint from $2,500, Brand Identity System from $6,500, Brand + Digital from $10,000.
+- Timelines: 2 weeks, 4 to 6 weeks, or 6 to 8 weeks.
+- First step: a free 30-minute discovery call at https://www.tonydoesdesign.com/book/
+- Website: https://www.tonydoesdesign.com/
+
+## About Tony Perez
+
+Tony has 12+ years of design experience, including design systems for a utility serving 500,000+ customers and the launch visuals for a software company. He holds a bachelor's degree in Multimedia Design and is finishing a master's in Human Factors Psychology (graduating December 2027), the study of how people perceive, remember and decide. He was quoted in the Stonebridge Herald (November 2026, "Cloud-Based Collaboration Platforms: 46 Experts Share Top Setup Tips"): https://stonebridgeherald.com/article/cloud-based-collaboration-platforms/
+
+## Which service fits
+
+- New business that needs to look credible quickly: Brand Sprint.
+- Business that has outgrown its first logo: Brand Identity System.
+- Brand and website both need work: Brand + Digital.
+- Painter, builder, roofer, plumber or other home service company: [branding for contractors](https://www.tonydoesdesign.com/contractor-branding/).
+- Clothing or streetwear brand: [streetwear graphic design](https://www.tonydoesdesign.com/streetwear-graphic-design/).
+- Business in Florida: [brand identity for Florida businesses](https://www.tonydoesdesign.com/brand-identity-florida/), done remotely.
+- Already has a brand and needs steady design help: NineFive Design Co., Tony's separate monthly subscription studio.
 
 ## Brand projects (Tony Does Design)
 
-- [Brand Sprint](https://www.tonydoesdesign.com/pricing/): from $2,500, 2 weeks. Logo mark and wordmark, colour and type system, brand usage guidelines, 3 social templates.
+- [Brand Sprint](https://www.tonydoesdesign.com/pricing/): from $2,500, 2 weeks. Logo mark and wordmark, color and type system, brand usage guidelines, 3 social templates.
 - [Brand Identity System](https://www.tonydoesdesign.com/pricing/): from $6,500, 4–6 weeks. Brand strategy and positioning, full identity system, detailed guidelines, digital and print asset library, 30 days of post-launch support.
 - [Brand + Digital](https://www.tonydoesdesign.com/pricing/): from $10,000, 6–8 weeks. Full brand identity system, website design and build, strategy and positioning, digital asset library and social templates, 45 days of post-launch support.
-- [Process](https://www.tonydoesdesign.com/process/): every project runs in five phases: discovery, strategy, design, production, handoff and launch.
+- [Compare packages and prices](https://www.tonydoesdesign.com/pricing/): what each package includes, side by side, and what to budget for separately.
+- [Process](https://www.tonydoesdesign.com/process/): five phases: discovery, strategy, design, production, then handoff and launch.
 
 ## Services
 
@@ -25,7 +48,7 @@ Which to choose: starting or repositioning a brand → a Tony Does Design packag
 
 ## Ongoing design (NineFive Design Co.)
 
-- [NineFive Design Subscription](https://www.ninefivedesign.com/): $997 per month. One active request at a time from a queue the client prioritises, 48-hour average turnaround per standard request, larger work delivered in agreed stages, pause or cancel anytime. Intended for businesses that already have a brand.
+- [NineFive Design Subscription](https://www.ninefivedesign.com/): $997 per month. One active request at a time from a queue the client prioritizes, 48-hour average turnaround per standard request, larger work delivered in agreed stages, pause or cancel anytime. Intended for businesses that already have a brand.
 
 ## Articles
 
@@ -37,6 +60,7 @@ Which to choose: starting or repositioning a brand → a Tony Does Design packag
 
 ## Selected work
 
+- [All work and websites](https://www.tonydoesdesign.com/work/): case studies, brand identities and live websites.
 - [Philadelphia Gas Works](https://www.tonydoesdesign.com/work/pgw-bill-redesign/): UX · Service design. A utility bill 500,000+ customers can actually read.
 - [OrbitCoat Painting](https://www.tonydoesdesign.com/work/orbitcoat-painting/): Brand identity. A retro-inspired identity for a Florida painter known for its service.
 - [LVMNY (Love Money)](https://www.tonydoesdesign.com/work/lvmny/): Streetwear · Graphic design. Streetwear graphics, including two designs that are still best sellers.
@@ -51,6 +75,16 @@ Which to choose: starting or repositioning a brand → a Tony Does Design packag
 - [Trucking Hungry](https://www.truckinghungry.com): Microsite platform for food trucks: live location, menu, hours and tap-to-call for $25 a month.
 - [PS & Co.](https://ps-and-co.vercel.app): Online store for small-batch soaps, candles, body care and spa services, with cart and checkout.
 - [NineFive Design Co.](https://www.ninefivedesign.com/): Subscription design studio. Ongoing creative for brands that already exist.
+
+## Common questions
+
+- **How much does a brand identity cost?** At Tony Does Design, a Brand Sprint starts at $2,500, a full Brand Identity System at $6,500 and an identity with a website at $10,000. Printing, photography, hosting and trademark work are separate.
+- **How long does it take?** Two weeks for a Brand Sprint, four to six weeks for a full identity and six to eight weeks with a website.
+- **How many concepts and revisions are included?** Three initial concepts and two rounds of refinement.
+- **Who owns the files?** The client owns the final files once the project is paid. Tony keeps the right to show the work in his portfolio.
+- **Do you have to be in Philadelphia?** No. Projects run remotely from the first call to the handoff.
+- **Does Tony design vehicle wraps, uniforms and yard signs?** Yes. A local printer or wrap shop gets production-ready vector files. Printing and installation are separate.
+- **Is Tony Does Design the same as NineFive Design Co.?** Tony runs both. Tony Does Design builds brands as one-time projects. NineFive is $997 a month for businesses that already have a brand.
 
 ## Contact
 
