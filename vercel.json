@@ -11,6 +11,86 @@
       "source": "/coffee/",
       "destination": "/book/",
       "permanent": true
+    },
+    {
+      "source": "/pgwbill",
+      "destination": "/work/pgw-bill-redesign/",
+      "permanent": true
+    },
+    {
+      "source": "/pgwbill/",
+      "destination": "/work/pgw-bill-redesign/",
+      "permanent": true
+    },
+    {
+      "source": "/pgwcrp",
+      "destination": "/work/pgw-bill-redesign/",
+      "permanent": true
+    },
+    {
+      "source": "/pgwcrp/",
+      "destination": "/work/pgw-bill-redesign/",
+      "permanent": true
+    },
+    {
+      "source": "/royal",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/royal/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/minuto",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/minuto/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/coolstuff",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/coolstuff/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio/",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/book/",
+      "permanent": true
+    },
+    {
+      "source": "/contact/",
+      "destination": "/book/",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/articles/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/",
+      "destination": "/articles/",
+      "permanent": true
     }
   ],
   "headers": [
